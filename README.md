@@ -1,26 +1,34 @@
-# 红警战网 Mac 版｜在 macOS 上玩《红色警戒 2》和《尤里的复仇》
+# 红警战网平台 Mac 版（RA2OL）｜红警2 联机对战
 
-**[下载 Mac 安装包（ZIP，约 365 MB）](https://github.com/zbao157-dotcom/RedAlertmac/releases/download/mac-2026-12-13/RedAlertMac.zip)**　·　[最新发行版](https://github.com/zbao157-dotcom/RedAlertmac/releases/latest)
+**这是红警战网平台（RA2OL）的非官方 Mac 启动器。** 登录后可以进入战网大厅，和其他玩家联机玩《红色警戒2》和《尤里的复仇》。
 
-我是个红警爱好者，做了这个 Mac 版启动器，方便大家一起联机。这是玩家个人适配的非官方版本。
+**[下载红警战网 Mac 安装包（ZIP，约 365 MB）](https://github.com/zbao157-dotcom/RedAlertmac/releases/download/mac-2026-12-13/RedAlertMac.zip)**　·　[最新发行版](https://github.com/zbao157-dotcom/RedAlertmac/releases/latest)　·　[反馈问题](https://github.com/zbao157-dotcom/RedAlertmac/issues)
 
-**系统兼容性**　目前支持 macOS 27 等版本。苹果后续推出新版 macOS 时，可能会出现兼容性问题。如果遇到问题，欢迎反馈，我会尝试解决。
+## 苹果电脑怎么玩红警2？三步进入战网大厅
 
-## 懒人安装，三步搞定
-
-1. 解压下载的 ZIP，双击「红警战网 Mac 安装.pkg」，按提示安装。
-2. 打开「红警战网」，点击「启动战网」，登录账号。
-3. **软件会自动下载安装游戏本体。** 等安装完成，就可以进入大厅联机了。
+1. **安装**　解压 `RedAlertMac.zip`，双击「红警战网 Mac 安装.pkg」，按提示安装。
+2. **登录**　打开「红警战网」，点击「启动战网」，登录你的战网账号。软件会自动下载安装游戏本体。
+3. **联机**　安装完成后进入战网大厅。想和朋友一起玩，就选同一个服务器，由一人创建房间，其他人加入。想直接开一局，点「快速匹配」。
 
 > [!IMPORTANT]
-> 首次运行时，请把「显示设置」里的所有选项调成和截图一致。改动任何一项都会遇到 Bug。
+> **首次开局前，请按图设置。** 打开战网大厅右上角的设置，进入「显示设置」。分辨率、显示补丁、运行方式和所有勾选项都要与截图一致，改动任何一项都会遇到 Bug。
 
-![红警战网显示设置，请逐项照图设置](display.png)
+![红警战网平台显示设置，首次运行请逐项照图设置](display.png)
 
-## Mac 启动器与战网大厅
+## 红警战网大厅与 Mac 启动器
 
-![Mac 版红警战网启动器](launcher.jpg)
+**联机大厅**　左侧选择服务器和房间，左下角可以创建房间，右上方可以快速匹配。
 
-![红警战网联机大厅](lobby.jpg)
+![红警战网平台 RA2OL 在 macOS 上的联机大厅、创建房间和快速匹配入口](lobby.jpg)
 
-作者 QQ：1573917238　·　邮箱：[1573917238@qq.com](mailto:1573917238@qq.com)　·　[反馈问题](https://github.com/zbao157-dotcom/RedAlertmac/issues)
+**Mac 启动器**　点击左下角的「启动战网」进入平台。
+
+![Mac 版红警战网启动器，包含启动战网、游戏目录和运行日志](launcher.jpg)
+
+## 兼容性与反馈
+
+**系统兼容性**　启动器内置 Wine，适用于 Apple Silicon（M 系列芯片）Mac，目前支持 macOS 27 等版本。苹果推出新版 macOS 后，可能会出现兼容性问题。欢迎反馈，我会尝试解决。
+
+我是个红警爱好者，做这个适配是为了让用苹果电脑的朋友也能一起打红警。如果进不了大厅，请告诉我你的 Mac 芯片型号、系统版本和卡在哪一步。
+
+作者 QQ：1573917238　·　邮箱：[1573917238@qq.com](mailto:1573917238@qq.com)
